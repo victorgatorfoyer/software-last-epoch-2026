@@ -1,0 +1,16 @@
+{
+  "build": "tw67-fe91e7",
+  "stack": [
+    "go",
+    "java",
+    "typescript"
+  ],
+  "flags": {
+    "core": true,
+    "utils": false,
+    "misc": false
+  },
+  "revision": 397,
+  "rev": "6yqg-014e"
+}
+# 5jjuxn
